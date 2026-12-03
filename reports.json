@@ -404,6 +404,15 @@
     "thumbnail": "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
   },
   {
+    "filename": "All YouTube Content by Views (Detailed).pdf",
+    "description": "All YT content sorted by views with Likes and Comments",
+    "categories": [
+      "youtube"
+    ],
+    "sortOrder": 21,
+    "thumbnail": "https://raw.githubusercontent.com/DriveTimeBM/BAND-MAID_creations/main/misc/youtube.svg"
+  },
+  {
     "filename": "All YouTube Content by Views Per Day.pdf",
     "description": "All YT content sorted by lifetime views per day",
     "categories": [
